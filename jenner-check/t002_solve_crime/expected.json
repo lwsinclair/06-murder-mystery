@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-17T15:47:29Z",
+  "_captured_run_id": "r_019ed642782477439029f317857e46ad",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote person (4 rows, 6 columns).",
+    "NOTE: Wrote drivers_license (3 rows, 9 columns).",
+    "NOTE: PROC SQL statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

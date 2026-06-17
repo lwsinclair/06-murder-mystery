@@ -1,0 +1,6 @@
+      date    type      city                           description
+----------  ------  --------  ------------------------------------
+20180115.0  murder  SQL_City  Security_footage_shows_two_witnesses
+         name     id  membership_status  plate_number   car_make  car_model
+-------------  -----  -----------------  ------------  ---------  ---------
+Jeremy_Bowers  48Z55               gold        0H42W2  Chevrolet   Spark_LS

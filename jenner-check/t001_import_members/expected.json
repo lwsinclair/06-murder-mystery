@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-17T15:46:57Z",
+  "_captured_run_id": "r_019ed64348e77a4188e58d865f4f614f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Imported 8 rows from gfnmem.",
+    "NOTE: PROC PRINT completed: 8 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

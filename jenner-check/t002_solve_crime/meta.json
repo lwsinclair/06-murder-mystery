@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_solve_crime",
+  "source_file": "06_murder_mystery.Rmd / sql-murder-mystery.db",
+  "source_blob_sha": "5aae29b3a8756282cd7fc532c6d8ff0e2ee1838a",
+  "source_commit": "32e696394c2ac55d49c8f49f0026eaf1d0428e65",
+  "tier": "real_data",
+  "notes": "Implements the assignment's SAS solving path: import the case tables, then walk the clue chain with PROC SQL multi-table INNER JOINs (LIKE, compound WHERE) to name the murderer. Rows drawn from the repo's bundled sql-murder-mystery.db; the join chain reproduces the known canonical answer (Jeremy Bowers, plate 0H42W2)."
+}

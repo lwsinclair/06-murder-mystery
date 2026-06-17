@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_import_members",
+  "source_file": "import-code.sas",
+  "source_blob_sha": "5aae29b3a8756282cd7fc532c6d8ff0e2ee1838a",
+  "source_commit": "32e696394c2ac55d49c8f49f0026eaf1d0428e65",
+  "tier": "real_data",
+  "notes": "Mirrors import-code.sas PROC IMPORT DBMS=CSV (GETNAMES, GUESSINGROWS) for the get_fit_now_member table; rows taken from the repo's bundled sql-murder-mystery.db, staged to a temp fileref so the import runs self-contained, then PROC PRINT + PROC FREQ summarize it."
+}
